@@ -1,16 +1,8 @@
 {
   "balance": 190.5688599579981,
   "open_positions": [],
-  "pending_setups": [
-    {
-      "direction": "short",
-      "gtop": 60201.74,
-      "gbottom": 59975.33,
-      "atr_at_bos": 239.50317752780197,
-      "bos_time": "2026-11-29T21:15:00+00:00"
-    }
-  ],
-  "last_processed_time": "2026-11-29T23:00:00+00:00",
+  "pending_setups": [],
+  "last_processed_time": "2026-11-30T04:00:00+00:00",
   "recent_fvg_keys": [
     [
       "long",
