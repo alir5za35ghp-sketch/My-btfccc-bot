@@ -1,15 +1,8 @@
 {
-  "balance": 206.09350525324703,
-  "open_positions": [
-    {
-      "direction": "long",
-      "entry": 46405.125,
-      "stop": 45964.84898436342,
-      "target": 47285.67703127315
-    }
-  ],
+  "balance": 204.03257020071456,
+  "open_positions": [],
   "pending_setups": [],
-  "last_processed_time": "2026-12-06T18:30:00+00:00",
+  "last_processed_time": "2026-12-07T00:30:00+00:00",
   "recent_fvg_keys": [
     [
       "long",
