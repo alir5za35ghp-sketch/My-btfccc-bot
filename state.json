@@ -2,13 +2,8 @@
   "balance": 209.90234107306776,
   "open_positions": [],
   "pending_setups": [],
-  "last_processed_time": "2026-12-11T16:00:00+00:00",
+  "last_processed_time": "2026-12-12T08:00:00+00:00",
   "recent_fvg_keys": [
-    [
-      "short",
-      76031.89,
-      76004.0
-    ],
     [
       "short",
       75936.34,
@@ -1003,6 +998,11 @@
       "short",
       46435.95,
       46031.39
+    ],
+    [
+      "long",
+      47107.92,
+      47006.99
     ]
   ]
 }
