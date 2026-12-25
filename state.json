@@ -3,27 +3,15 @@
   "open_positions": [],
   "pending_setups": [
     {
-      "direction": "short",
-      "gtop": 49444.05,
-      "gbottom": 49246.49,
-      "atr_at_bos": 342.90084053912153,
-      "bos_time": "2026-12-24T18:15:00+00:00"
-    },
-    {
-      "direction": "short",
-      "gtop": 49145.31,
-      "gbottom": 48919.61,
-      "atr_at_bos": 344.5800662148988,
-      "bos_time": "2026-12-24T18:30:00+00:00"
+      "direction": "long",
+      "gtop": 48780.64,
+      "gbottom": 48611.31,
+      "atr_at_bos": 285.9078205875698,
+      "bos_time": "2026-12-24T22:15:00+00:00"
     }
   ],
-  "last_processed_time": "2026-12-24T21:15:00+00:00",
+  "last_processed_time": "2026-12-25T01:30:00+00:00",
   "recent_fvg_keys": [
-    [
-      "short",
-      61862.51,
-      61725.08
-    ],
     [
       "short",
       62278.96,
@@ -1018,6 +1006,11 @@
       "short",
       49145.31,
       48919.61
+    ],
+    [
+      "long",
+      48780.64,
+      48611.31
     ]
   ]
 }
